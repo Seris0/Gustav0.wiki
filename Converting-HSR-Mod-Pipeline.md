@@ -75,6 +75,10 @@ uav_byte_stride = 4
 
 > :bulb: **Reminder**: If `override_vertex_count` or `override_byte_stride` is missing in your conversion, add them manually. `override_byte_stride` is always `40`, and `override_vertex_count` must match the previous `\SRMI\vertex_count` value.
 
+# :movie_camera: Video Example:
+
+
+https://github.com/user-attachments/assets/96bce16c-a8a7-48f5-b215-dddf0c83fddc
 
 
 ## ⚠️ Important Caveats
