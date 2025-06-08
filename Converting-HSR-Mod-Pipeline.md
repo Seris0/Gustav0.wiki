@@ -80,6 +80,8 @@ uav_byte_stride = 4
 
 https://github.com/user-attachments/assets/96bce16c-a8a7-48f5-b215-dddf0c83fddc
 
+[Example Mod Link](https://gamebanana.com/mods/583855)
+
 
 ## ⚠️ Important Caveats
 
