@@ -39,6 +39,10 @@ endif
 hash = <same hash>
 handling = skip
 vb2 = Resource<ModName>Blend
+if DRAW_TYPE == 1
+  vb0 = Resource<ModName>Position
+  draw = 4435, 0
+endif
 
 if DRAW_TYPE == 8
   Resource\SRMI\PositionBuffer = ref Resource<ModName>PositionCS
