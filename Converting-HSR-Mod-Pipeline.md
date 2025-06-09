@@ -26,7 +26,7 @@ elif DRAW_TYPE == 1
   $_blend_ = 2
 endif
 ```
-#### ✅ NEW:
+### ✅ NEW:
 
 ```ini
 [TextureOverride<ModName>Blend]
