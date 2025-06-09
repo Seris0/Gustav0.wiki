@@ -1,6 +1,12 @@
 # ✅ Manual HSR Mod Pipeline Convert
-
 How convert an **older-style CS pipeline** (DrawCS, dynamic blend logic) into the **newer Batched Pose format**.
+***
+## Requeriments
+- XXMI 0.6.6 and SRMI 2.1.0
+
+![image](https://github.com/user-attachments/assets/d8a4e2c4-a4a0-4222-bbdb-675cfc6c9e37)
+
+
 
 ## 1. [TextureOverride<ModName>Blend]
 
