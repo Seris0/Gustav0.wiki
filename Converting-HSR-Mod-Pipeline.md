@@ -4,7 +4,7 @@ How convert an **older-style CS pipeline** (DrawCS, dynamic blend logic) into th
 
 ## 1. [TextureOverride<ModName>Blend]
 
-### ❌ OLD:
+- ### ❌ OLD:
 
 ```ini
 [TextureOverride<ModName>Blend]
@@ -26,7 +26,7 @@ elif DRAW_TYPE == 1
   $_blend_ = 2
 endif
 ```
-### ✅ NEW:
+- ### ✅ NEW:
 
 ```ini
 [TextureOverride<ModName>Blend]
@@ -47,7 +47,7 @@ endif
 
 ### 2. [TextureOverride<ModName>VertexLimitRaise/Draw/Limit/Draw_Limit]
 
-### ❌ OLD:
+- ### ❌ OLD:
 
 ```ini
 [TextureOverride<ModName>VertexLimitRaise/Draw/Limit/Draw_Limit]
@@ -59,7 +59,7 @@ if DRAW_TYPE != 1 && DRAW_TYPE != 8 && $_blend_ > 0
   this = ref Resource<ModName>DrawCS
 endif
 ```
-### ✅ NEW:
+- ### ✅ NEW:
 
 ```ini
 [TextureOverride<ModName>VertexLimitRaise/Draw/Limit/Draw_Limit]
