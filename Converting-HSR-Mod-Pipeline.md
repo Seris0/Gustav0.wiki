@@ -1,4 +1,4 @@
-# :white_check_mark: Converting HSR Mod Pipeline 
+# ✅ Converting HSR Mod Pipeline 
 
 How convert an **older-style CS pipeline** (DrawCS, dynamic blend logic) into the **newer Batched Pose format**.
 
