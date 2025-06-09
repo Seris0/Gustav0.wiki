@@ -73,6 +73,7 @@ uav_byte_stride = 4
 * Removed `$_blend_` logic and conditional blocks
 * Added `uav_byte_stride = 4`
 
+> [!WARNING]
 > :bulb: **Reminder**: If `override_vertex_count` or `override_byte_stride` is missing in your conversion, add them manually. `override_byte_stride` is always `40`, and `override_vertex_count` must match the previous `\SRMI\vertex_count` value.
 
 # :movie_camera: Video Example:
