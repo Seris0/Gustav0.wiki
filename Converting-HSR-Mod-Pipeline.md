@@ -2,9 +2,9 @@
 
 How convert an **older-style CS pipeline** (DrawCS, dynamic blend logic) into the **newer Batched Pose format**.
 
-### 1. `[TextureOverride<ModName>Blend]`
+## 1. [TextureOverride<ModName>Blend]
 
-### :x: OLD:
+### ❌ OLD:
 
 ```ini
 [TextureOverride<ModName>Blend]
@@ -26,7 +26,7 @@ elif DRAW_TYPE == 1
   $_blend_ = 2
 endif
 ```
-### :white_check_mark: NEW:
+#### ✅ NEW:
 
 ```ini
 [TextureOverride<ModName>Blend]
