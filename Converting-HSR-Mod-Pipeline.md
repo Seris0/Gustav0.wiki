@@ -45,9 +45,9 @@ endif
 * `vertcount` changed to `vertex_count`
 * All conditional logic for `DRAW_TYPE == 1` and `$_blend_` :x: removed
 
-### 2. `[TextureOverride<ModName>VertexLimitRaise/Draw/Limit/Draw_Limit]`
+### 2. [TextureOverride<ModName>VertexLimitRaise/Draw/Limit/Draw_Limit]
 
-### :x: OLD:
+### ❌ OLD:
 
 ```ini
 [TextureOverride<ModName>VertexLimitRaise/Draw/Limit/Draw_Limit]
@@ -59,7 +59,7 @@ if DRAW_TYPE != 1 && DRAW_TYPE != 8 && $_blend_ > 0
   this = ref Resource<ModName>DrawCS
 endif
 ```
-### :white_check_mark: NEW:
+### ✅ NEW:
 
 ```ini
 [TextureOverride<ModName>VertexLimitRaise/Draw/Limit/Draw_Limit]
@@ -76,7 +76,7 @@ uav_byte_stride = 4
 > [!WARNING]
 > :bulb: **Reminder**: If `override_vertex_count` or `override_byte_stride` is missing in your conversion, add them manually. `override_byte_stride` is always `40`, and `override_vertex_count` must match the previous `\SRMI\vertex_count` value.
 
-# :movie_camera: Video Example:
+# 🎥 Video Example:
 
 
 https://github.com/user-attachments/assets/96bce16c-a8a7-48f5-b215-dddf0c83fddc
