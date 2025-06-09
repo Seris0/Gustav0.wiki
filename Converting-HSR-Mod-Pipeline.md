@@ -1,4 +1,4 @@
-# ✅ Converting HSR Mod Pipeline 
+# ✅ Manual HSR Mod Pipeline Convert
 
 How convert an **older-style CS pipeline** (DrawCS, dynamic blend logic) into the **newer Batched Pose format**.
 
