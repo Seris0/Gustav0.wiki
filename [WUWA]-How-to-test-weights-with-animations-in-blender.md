@@ -1,6 +1,6 @@
 # WuWa Animation Extraction & Import Guide
 
-## 🧰 Requirements
+## 🛠️ Requirements
 
 ### ✅ WuWa Installed
 
@@ -11,24 +11,24 @@ Obviously, you need the game installed.
 Use the custom fork with animation support.
 Direct file links:
 
-* 🔹 [[FModel.exe (Discord CDN, will expire)](https://cdn.discordapp.com/attachments/1242494993927766147/1373032529321525298/FModel.exe?ex=687df870&is=687ca6f0&hm=f617d8669e4d4011b8577d6f78da0328c4e2a73d0abe21c3b7a5a18bdc922f38)](https://cdn.discordapp.com/attachments/1242494993927766147/1373032529321525298/FModel.exe?ex=687df870&is=687ca6f0&hm=f617d8669e4d4011b8577d6f78da0328c4e2a73d0abe21c3b7a5a18bdc922f38)
-* 🔹 [[Reupload link (yowai)](https://yowai.bbaka.moe/6axweEyAsfnq.exe)](https://yowai.bbaka.moe/6axweEyAsfnq.exe)
-* 🔹 [[Message from maintainer (Discord)](https://discord.com/channels/637265123144237061/1242494993927766147/1373032529644228648)](https://discord.com/channels/637265123144237061/1242494993927766147/1373032529644228648)
+* 🔹 [FModel.exe (Discord CDN, will expire)](https://cdn.discordapp.com/attachments/1242494993927766147/1373032529321525298/FModel.exe?ex=687df870&is=687ca6f0&hm=f617d8669e4d4011b8577d6f78da0328c4e2a73d0abe21c3b7a5a18bdc922f38)
+* 🔹 [Reupload link (yowai)](https://yowai.bbaka.moe/6axweEyAsfnq.exe)
+* 🔹 [Message from maintainer (Discord)](https://discord.com/channels/637265123144237061/1242494993927766147/1373032529644228648)
 
 ### ✅ Blender Addons
 
 * 🔹 **PSK/PSA Importer** (Blender 3.6/4.0+):
-  [DarklightGames/io\_scene\_psk\_psa](https://github.com/[DarklightGames/io_scene_psk_psa](https://github.com/DarklightGames/io_scene_psk_psa))
+  [DarklightGames/io\_scene\_psk\_psa](https://github.com/DarklightGames/io_scene_psk_psa)
 
 * 🔹 **UEFormat Importer** (Blender 4.0+ only):
-  [[h4lfheart/UEFormat](https://github.com/h4lfheart/UEFormat/tree/blender)](https://github.com/h4lfheart/UEFormat/tree/blender)
+  [h4lfheart/UEFormat](https://github.com/h4lfheart/UEFormat/tree/blender)
 
 * 🔹 **XXMI Armature Addon**:
-  [[Seris0/Gustav0 - ArmatureXXMI](https://github.com/Seris0/Gustav0/tree/main/Addons/ArmatureXXMI)](https://github.com/Seris0/Gustav0/tree/main/Addons/ArmatureXXMI)
+  [Seris0/Gustav0 - ArmatureXXMI](https://github.com/Seris0/Gustav0/tree/main/Addons/ArmatureXXMI)
 
 ### ✅ WW AES Keys
 
-* 🔹 [[AES Key List](https://github.com/ClostroOffi/wuwa-aes-archive)](https://github.com/ClostroOffi/wuwa-aes-archive)
+* 🔹 [AES Key List](https://github.com/ClostroOffi/wuwa-aes-archive)
 
 ---
 
