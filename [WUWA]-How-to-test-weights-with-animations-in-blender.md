@@ -121,7 +121,7 @@ https://github.com/user-attachments/assets/5d09e14b-8e76-4ab5-abd7-914bfaef258f
 
 ##  Credits
 
-Special thanks to **Yuki (Voidnon)** for the videos and step-by-step guide.
+Special thanks to **yuki (Voidnon)** for the videos and step-by-step guide.
 
 ---
 # 
