@@ -109,10 +109,19 @@ Here is a full video walkthrough of the entire process, from model import to ani
 
 **▶️ WuWa Animation Full Guide**
 
-[Watch Full Guide](https://streamable.com/79tbx5)
+[PART1]
+
+https://github.com/user-attachments/assets/00aa41bf-f79f-4c8b-baf8-ac86180e6204
+
+[PART2]
+
+https://github.com/user-attachments/assets/5d09e14b-8e76-4ab5-abd7-914bfaef258f
+
+
 
 ##  Credits
 
 Special thanks to **Yuki (Voidnon)** for the videos and step-by-step guide.
 
 ---
+# 
