@@ -32,6 +32,17 @@ Direct file links:
 
 ---
 
+## 🎥 Video Guide Ripping Animation
+
+Below is an embedded video that walks through the full process of ripping game animations and assets:
+
+**▶️ Ripping Game Animation / Asset**
+
+
+https://github.com/user-attachments/assets/6217e16d-7f89-4eff-88c8-9a2652348050
+
+---
+
 ## 📦 Process
 
 1. **Import model**
