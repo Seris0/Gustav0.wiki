@@ -99,7 +99,20 @@ https://github.com/user-attachments/assets/6217e16d-7f89-4eff-88c8-9a2652348050
 ## 🧹 Final Cleanup
 
 * In the **NonLinear Animation** tab, **disable all other tracks**.
-
 * Use the **XXMI Armature Addon**
+
+---
+
+## 🎞️ Full Guide Video
+
+Here is a full video walkthrough of the entire process, from model import to animation baking:
+
+**▶️ WuWa Animation Full Guide**
+
+[Watch Full Guide](https://streamable.com/79tbx5)
+
+##  Credits
+
+Special thanks to **Yuki (Voidnon)** for the videos and step-by-step guide.
 
 ---
